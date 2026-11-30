@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T05:39:47.645540",
+  "lastUpdated": "2026-11-30T06:13:01.609626",
   "models": [
     {
       "name": "llama3.1",
@@ -250,16 +250,16 @@
       "fullName": "qwq"
     },
     {
+      "name": "moondream",
+      "fullName": "moondream"
+    },
+    {
       "name": "qwen3-coder-next",
       "fullName": "qwen3-coder-next"
     },
     {
       "name": "dolphin-llama3",
       "fullName": "dolphin-llama3"
-    },
-    {
-      "name": "moondream",
-      "fullName": "moondream"
     },
     {
       "name": "glm-4.7-flash",
@@ -786,12 +786,12 @@
       "fullName": "muse-glimmer"
     },
     {
-      "name": "sailor2",
-      "fullName": "sailor2"
-    },
-    {
       "name": "granite-embedding",
       "fullName": "granite-embedding"
+    },
+    {
+      "name": "sailor2",
+      "fullName": "sailor2"
     },
     {
       "name": "mistral-medium-3.5",
@@ -806,24 +806,24 @@
       "fullName": "tulu3"
     },
     {
-      "name": "dbrx",
-      "fullName": "dbrx"
-    },
-    {
       "name": "glm-5.3",
       "fullName": "glm-5.3"
+    },
+    {
+      "name": "dbrx",
+      "fullName": "dbrx"
     },
     {
       "name": "lfm2.5",
       "fullName": "lfm2.5"
     },
     {
-      "name": "glm-5.2",
-      "fullName": "glm-5.2"
-    },
-    {
       "name": "devstral-2",
       "fullName": "devstral-2"
+    },
+    {
+      "name": "glm-5.2",
+      "fullName": "glm-5.2"
     },
     {
       "name": "command-r7b",
@@ -882,36 +882,40 @@
       "fullName": "cogito-2.1"
     },
     {
-      "name": "medgemma1.5",
-      "fullName": "medgemma1.5"
-    },
-    {
       "name": "glm-5.3-flash",
       "fullName": "glm-5.3-flash"
     },
     {
-      "name": "marco-o1",
-      "fullName": "marco-o1"
+      "name": "medgemma1.5",
+      "fullName": "medgemma1.5"
     },
     {
       "name": "functiongemma",
       "fullName": "functiongemma"
     },
     {
-      "name": "bonsai-2",
-      "fullName": "bonsai-2"
+      "name": "marco-o1",
+      "fullName": "marco-o1"
     },
     {
-      "name": "command-r7b-arabic",
-      "fullName": "command-r7b-arabic"
+      "name": "bonsai-2",
+      "fullName": "bonsai-2"
     },
     {
       "name": "embeddinggemma-2",
       "fullName": "embeddinggemma-2"
     },
     {
+      "name": "command-r7b-arabic",
+      "fullName": "command-r7b-arabic"
+    },
+    {
       "name": "laguna-s-2.1",
       "fullName": "laguna-s-2.1"
+    },
+    {
+      "name": "inkling-2-mini",
+      "fullName": "inkling-2-mini"
     },
     {
       "name": "tev1",
@@ -928,10 +932,6 @@
     {
       "name": "phonon",
       "fullName": "phonon"
-    },
-    {
-      "name": "inkling-2-mini",
-      "fullName": "inkling-2-mini"
     },
     {
       "name": "ripple-preview",
@@ -990,24 +990,24 @@
       "fullName": "north-mini-code-1.0"
     },
     {
-      "name": "d1",
-      "fullName": "d1"
-    },
-    {
       "name": "nemotron-3.5-bolt",
       "fullName": "nemotron-3.5-bolt"
+    },
+    {
+      "name": "d1",
+      "fullName": "d1"
     },
     {
       "name": "lfm3-omni",
       "fullName": "lfm3-omni"
     },
     {
-      "name": "minicpm-v4.5",
-      "fullName": "minicpm-v4.5"
-    },
-    {
       "name": "autotrust-jev",
       "fullName": "autotrust-jev"
+    },
+    {
+      "name": "minicpm-v4.5",
+      "fullName": "minicpm-v4.5"
     },
     {
       "name": "d1-omni",
