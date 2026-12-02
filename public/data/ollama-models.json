@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T14:56:56.402512",
+  "lastUpdated": "2026-12-02T20:43:42.471664",
   "models": [
     {
       "name": "deepseek-r1",
@@ -6480,6 +6480,19 @@
         }
       ],
       "defaultSize": "774b",
+      "defaultDiskSize": "未知"
+    },
+    {
+      "name": "flint-1.1",
+      "fullName": "flint-1.1",
+      "description": "482",
+      "modelSize": "",
+      "tags": [],
+      "downloads": "0",
+      "lastUpdated": "5 hours ago",
+      "runCommand": "ollama run flint-1.1",
+      "parameterVersions": [],
+      "defaultSize": "",
       "defaultDiskSize": "未知"
     }
   ]

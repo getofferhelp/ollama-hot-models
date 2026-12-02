@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T14:19:08.257079",
+  "lastUpdated": "2026-12-02T20:06:04.649951",
   "models": [
     {
       "name": "llama3.1",
@@ -94,12 +94,12 @@
       "fullName": "qwen"
     },
     {
-      "name": "qwen3.6",
-      "fullName": "qwen3.6"
-    },
-    {
       "name": "qwen3.8",
       "fullName": "qwen3.8"
+    },
+    {
+      "name": "qwen3.6",
+      "fullName": "qwen3.6"
     },
     {
       "name": "phi4",
@@ -370,12 +370,12 @@
       "fullName": "deepseek-llm"
     },
     {
-      "name": "zephyr",
-      "fullName": "zephyr"
-    },
-    {
       "name": "falcon",
       "fullName": "falcon"
+    },
+    {
+      "name": "zephyr",
+      "fullName": "zephyr"
     },
     {
       "name": "glm4",
@@ -390,16 +390,16 @@
       "fullName": "nous-hermes"
     },
     {
+      "name": "llava-phi3",
+      "fullName": "llava-phi3"
+    },
+    {
       "name": "neural-chat",
       "fullName": "neural-chat"
     },
     {
       "name": "deepscaler",
       "fullName": "deepscaler"
-    },
-    {
-      "name": "llava-phi3",
-      "fullName": "llava-phi3"
     },
     {
       "name": "deepseek-v2",
@@ -458,12 +458,12 @@
       "fullName": "wizard-math"
     },
     {
-      "name": "stable-code",
-      "fullName": "stable-code"
-    },
-    {
       "name": "internlm2",
       "fullName": "internlm2"
+    },
+    {
+      "name": "stable-code",
+      "fullName": "stable-code"
     },
     {
       "name": "llama-guard3",
@@ -522,12 +522,12 @@
       "fullName": "phind-codellama"
     },
     {
-      "name": "starling-lm",
-      "fullName": "starling-lm"
-    },
-    {
       "name": "nemotron-3-nano",
       "fullName": "nemotron-3-nano"
+    },
+    {
+      "name": "starling-lm",
+      "fullName": "starling-lm"
     },
     {
       "name": "mistral-small3.1",
@@ -578,16 +578,16 @@
       "fullName": "yarn-mistral"
     },
     {
+      "name": "nemotron-3.5-lightning",
+      "fullName": "nemotron-3.5-lightning"
+    },
+    {
       "name": "nexusraven",
       "fullName": "nexusraven"
     },
     {
       "name": "meditron",
       "fullName": "meditron"
-    },
-    {
-      "name": "nemotron-3.5-lightning",
-      "fullName": "nemotron-3.5-lightning"
     },
     {
       "name": "bakllava",
@@ -626,12 +626,12 @@
       "fullName": "nemotron-mini"
     },
     {
-      "name": "codegeex4",
-      "fullName": "codegeex4"
-    },
-    {
       "name": "deepseek-ocr",
       "fullName": "deepseek-ocr"
+    },
+    {
+      "name": "codegeex4",
+      "fullName": "codegeex4"
     },
     {
       "name": "opencoder",
@@ -746,16 +746,16 @@
       "fullName": "open-orca-platypus2"
     },
     {
+      "name": "ornith-1.5",
+      "fullName": "ornith-1.5"
+    },
+    {
       "name": "deepseek-v4-pro",
       "fullName": "deepseek-v4-pro"
     },
     {
       "name": "codebooga",
       "fullName": "codebooga"
-    },
-    {
-      "name": "ornith-1.5",
-      "fullName": "ornith-1.5"
     },
     {
       "name": "kimi-k2.6",
@@ -854,24 +854,28 @@
       "fullName": "deepseek-v2.5"
     },
     {
-      "name": "bge-large",
-      "fullName": "bge-large"
-    },
-    {
       "name": "deepseek-v4.1-flash",
       "fullName": "deepseek-v4.1-flash"
     },
     {
-      "name": "smallthinker",
-      "fullName": "smallthinker"
+      "name": "bge-large",
+      "fullName": "bge-large"
     },
     {
       "name": "qwen3.8-flash-next",
       "fullName": "qwen3.8-flash-next"
     },
     {
+      "name": "smallthinker",
+      "fullName": "smallthinker"
+    },
+    {
       "name": "kimi-k2.7-code",
       "fullName": "kimi-k2.7-code"
+    },
+    {
+      "name": "inkling-2-mini",
+      "fullName": "inkling-2-mini"
     },
     {
       "name": "command-a",
@@ -902,10 +906,6 @@
       "fullName": "marco-o1"
     },
     {
-      "name": "inkling-2-mini",
-      "fullName": "inkling-2-mini"
-    },
-    {
       "name": "embeddinggemma-2",
       "fullName": "embeddinggemma-2"
     },
@@ -918,16 +918,20 @@
       "fullName": "laguna-s-2.1"
     },
     {
-      "name": "tev1",
-      "fullName": "tev1"
-    },
-    {
       "name": "ripple-preview",
       "fullName": "ripple-preview"
     },
     {
+      "name": "tev1",
+      "fullName": "tev1"
+    },
+    {
       "name": "nemotron-cascade-2",
       "fullName": "nemotron-cascade-2"
+    },
+    {
+      "name": "mimo-v2.6",
+      "fullName": "mimo-v2.6"
     },
     {
       "name": "gpt-oss-safeguard",
@@ -936,10 +940,6 @@
     {
       "name": "phonon",
       "fullName": "phonon"
-    },
-    {
-      "name": "mimo-v2.6",
-      "fullName": "mimo-v2.6"
     },
     {
       "name": "laguna-xs-2.1",
@@ -966,12 +966,12 @@
       "fullName": "lfm3"
     },
     {
-      "name": "kimi-k3",
-      "fullName": "kimi-k3"
-    },
-    {
       "name": "flint",
       "fullName": "flint"
+    },
+    {
+      "name": "kimi-k3",
+      "fullName": "kimi-k3"
     },
     {
       "name": "nimble",
@@ -986,12 +986,12 @@
       "fullName": "clef-flash"
     },
     {
-      "name": "north-mini-code-1.0",
-      "fullName": "north-mini-code-1.0"
-    },
-    {
       "name": "nemotron-3.5-bolt",
       "fullName": "nemotron-3.5-bolt"
+    },
+    {
+      "name": "north-mini-code-1.0",
+      "fullName": "north-mini-code-1.0"
     },
     {
       "name": "d1",
@@ -1088,6 +1088,10 @@
     {
       "name": "hy4",
       "fullName": "hy4"
+    },
+    {
+      "name": "flint-1.1",
+      "fullName": "flint-1.1"
     }
   ]
 }
