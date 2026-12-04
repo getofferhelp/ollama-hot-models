@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T20:43:42.471664",
+  "lastUpdated": "2026-12-04T00:26:29.530487",
   "models": [
     {
       "name": "deepseek-r1",
@@ -6491,6 +6491,84 @@
       "downloads": "0",
       "lastUpdated": "5 hours ago",
       "runCommand": "ollama run flint-1.1",
+      "parameterVersions": [],
+      "defaultSize": "",
+      "defaultDiskSize": "未知"
+    },
+    {
+      "name": "glm-5.4",
+      "fullName": "glm-5.4",
+      "description": "2,544",
+      "modelSize": "744b",
+      "tags": [
+        "744b"
+      ],
+      "downloads": "0",
+      "lastUpdated": "2 days ago",
+      "runCommand": "ollama run glm-5.4",
+      "parameterVersions": [
+        {
+          "size": "744b",
+          "diskSize": "未知"
+        }
+      ],
+      "defaultSize": "744b",
+      "defaultDiskSize": "未知"
+    },
+    {
+      "name": "medgemma2",
+      "fullName": "medgemma2",
+      "description": "1,775",
+      "modelSize": "26b",
+      "tags": [
+        "26b"
+      ],
+      "downloads": "0",
+      "lastUpdated": "17 hours ago",
+      "runCommand": "ollama run medgemma2",
+      "parameterVersions": [
+        {
+          "size": "26b",
+          "diskSize": "未知"
+        }
+      ],
+      "defaultSize": "26b",
+      "defaultDiskSize": "未知"
+    },
+    {
+      "name": "molmo3",
+      "fullName": "molmo3",
+      "description": "175",
+      "modelSize": "4b",
+      "tags": [
+        "4b",
+        "8b"
+      ],
+      "downloads": "0",
+      "lastUpdated": "4 hours ago",
+      "runCommand": "ollama run molmo3",
+      "parameterVersions": [
+        {
+          "size": "4b",
+          "diskSize": "未知"
+        },
+        {
+          "size": "8b",
+          "diskSize": "未知"
+        }
+      ],
+      "defaultSize": "4b",
+      "defaultDiskSize": "未知"
+    },
+    {
+      "name": "ergo",
+      "fullName": "ergo",
+      "description": "70",
+      "modelSize": "",
+      "tags": [],
+      "downloads": "0",
+      "lastUpdated": "2 days ago",
+      "runCommand": "ollama run ergo",
       "parameterVersions": [],
       "defaultSize": "",
       "defaultDiskSize": "未知"
