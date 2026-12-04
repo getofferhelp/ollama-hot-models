@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T00:26:26.463443",
+  "lastUpdated": "2026-12-04T12:58:52.987330",
   "models": [
     {
       "name": "llama3.1",
@@ -6340,6 +6340,19 @@
       "downloads": "0",
       "lastUpdated": "2 days ago",
       "runCommand": "ollama run ergo",
+      "parameterVersions": [],
+      "defaultSize": "",
+      "defaultDiskSize": "未知"
+    },
+    {
+      "name": "qwen4",
+      "fullName": "qwen4",
+      "description": "31.2K",
+      "modelSize": "",
+      "tags": [],
+      "downloads": "0",
+      "lastUpdated": "13 hours ago",
+      "runCommand": "ollama run qwen4",
       "parameterVersions": [],
       "defaultSize": "",
       "defaultDiskSize": "未知"
