@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T11:43:08.899369",
+  "lastUpdated": "2026-12-14T12:28:25.969877",
   "models": [
     {
       "name": "llama3.1",
@@ -190,12 +190,12 @@
       "fullName": "mistral-small"
     },
     {
-      "name": "starcoder2",
-      "fullName": "starcoder2"
-    },
-    {
       "name": "embeddinggemma",
       "fullName": "embeddinggemma"
+    },
+    {
+      "name": "starcoder2",
+      "fullName": "starcoder2"
     },
     {
       "name": "granite3.1-moe",
@@ -410,6 +410,10 @@
       "fullName": "wizardlm2"
     },
     {
+      "name": "qwen4",
+      "fullName": "qwen4"
+    },
+    {
       "name": "llama2-chinese",
       "fullName": "llama2-chinese"
     },
@@ -448,10 +452,6 @@
     {
       "name": "lfm2",
       "fullName": "lfm2"
-    },
-    {
-      "name": "qwen4",
-      "fullName": "qwen4"
     },
     {
       "name": "nous-hermes2",
@@ -546,12 +546,12 @@
       "fullName": "solar"
     },
     {
-      "name": "stable-beluga",
-      "fullName": "stable-beluga"
-    },
-    {
       "name": "shieldgemma",
       "fullName": "shieldgemma"
+    },
+    {
+      "name": "stable-beluga",
+      "fullName": "stable-beluga"
     },
     {
       "name": "wizardlm",
@@ -582,12 +582,12 @@
       "fullName": "llama-pro"
     },
     {
-      "name": "yarn-mistral",
-      "fullName": "yarn-mistral"
-    },
-    {
       "name": "meditron",
       "fullName": "meditron"
+    },
+    {
+      "name": "yarn-mistral",
+      "fullName": "yarn-mistral"
     },
     {
       "name": "nexusraven",
@@ -746,12 +746,12 @@
       "fullName": "deepseek-v4-pro"
     },
     {
-      "name": "wizard-vicuna",
-      "fullName": "wizard-vicuna"
-    },
-    {
       "name": "rnj-1",
       "fullName": "rnj-1"
+    },
+    {
+      "name": "wizard-vicuna",
+      "fullName": "wizard-vicuna"
     },
     {
       "name": "open-orca-platypus2",
@@ -794,28 +794,28 @@
       "fullName": "granite3.2"
     },
     {
-      "name": "granite-embedding",
-      "fullName": "granite-embedding"
+      "name": "inkling-2-mini",
+      "fullName": "inkling-2-mini"
     },
     {
-      "name": "sailor2",
-      "fullName": "sailor2"
+      "name": "granite-embedding",
+      "fullName": "granite-embedding"
     },
     {
       "name": "mistral-medium-3.5",
       "fullName": "mistral-medium-3.5"
     },
     {
-      "name": "inkling-2-mini",
-      "fullName": "inkling-2-mini"
-    },
-    {
-      "name": "r1-1776",
-      "fullName": "r1-1776"
+      "name": "sailor2",
+      "fullName": "sailor2"
     },
     {
       "name": "lfm2.5",
       "fullName": "lfm2.5"
+    },
+    {
+      "name": "r1-1776",
+      "fullName": "r1-1776"
     },
     {
       "name": "tulu3",
@@ -826,16 +826,16 @@
       "fullName": "devstral-2"
     },
     {
+      "name": "granite4.2",
+      "fullName": "granite4.2"
+    },
+    {
       "name": "dbrx",
       "fullName": "dbrx"
     },
     {
       "name": "glm-5.2",
       "fullName": "glm-5.2"
-    },
-    {
-      "name": "granite4.2",
-      "fullName": "granite4.2"
     },
     {
       "name": "command-r7b",
@@ -850,12 +850,12 @@
       "fullName": "granite3-guardian"
     },
     {
-      "name": "phi4-mini-reasoning",
-      "fullName": "phi4-mini-reasoning"
-    },
-    {
       "name": "deepseek-v4.1-flash",
       "fullName": "deepseek-v4.1-flash"
+    },
+    {
+      "name": "phi4-mini-reasoning",
+      "fullName": "phi4-mini-reasoning"
     },
     {
       "name": "qwen3.8-flash-next",
@@ -870,12 +870,12 @@
       "fullName": "deepseek-v2.5"
     },
     {
-      "name": "bge-large",
-      "fullName": "bge-large"
-    },
-    {
       "name": "embeddinggemma-2",
       "fullName": "embeddinggemma-2"
+    },
+    {
+      "name": "bge-large",
+      "fullName": "bge-large"
     },
     {
       "name": "smallthinker",
@@ -934,12 +934,12 @@
       "fullName": "laguna-s-2.1"
     },
     {
-      "name": "nemotron-cascade-2",
-      "fullName": "nemotron-cascade-2"
-    },
-    {
       "name": "d3",
       "fullName": "d3"
+    },
+    {
+      "name": "nemotron-cascade-2",
+      "fullName": "nemotron-cascade-2"
     },
     {
       "name": "phonon",
@@ -982,12 +982,12 @@
       "fullName": "d1"
     },
     {
-      "name": "kimi-k3",
-      "fullName": "kimi-k3"
-    },
-    {
       "name": "clef-flash",
       "fullName": "clef-flash"
+    },
+    {
+      "name": "kimi-k3",
+      "fullName": "kimi-k3"
     },
     {
       "name": "minicpm-v4.6",
@@ -998,12 +998,12 @@
       "fullName": "nemotron-3.5-bolt"
     },
     {
-      "name": "autotrust-jev",
-      "fullName": "autotrust-jev"
-    },
-    {
       "name": "d1-omni",
       "fullName": "d1-omni"
+    },
+    {
+      "name": "autotrust-jev",
+      "fullName": "autotrust-jev"
     },
     {
       "name": "lfm3-omni",
@@ -1042,12 +1042,12 @@
       "fullName": "nemotron-3.5-super"
     },
     {
-      "name": "minimax-m3.1-flash",
-      "fullName": "minimax-m3.1-flash"
-    },
-    {
       "name": "kev",
       "fullName": "kev"
+    },
+    {
+      "name": "minimax-m3.1-flash",
+      "fullName": "minimax-m3.1-flash"
     },
     {
       "name": "granite4.1-guardian",
@@ -1062,24 +1062,24 @@
       "fullName": "laguna-xs.2"
     },
     {
-      "name": "nimble-v3",
-      "fullName": "nimble-v3"
-    },
-    {
       "name": "molmo3",
       "fullName": "molmo3"
     },
     {
-      "name": "mistral-large-4",
-      "fullName": "mistral-large-4"
+      "name": "nimble-v3",
+      "fullName": "nimble-v3"
+    },
+    {
+      "name": "medgemma2",
+      "fullName": "medgemma2"
     },
     {
       "name": "kimi-k3.1-pro",
       "fullName": "kimi-k3.1-pro"
     },
     {
-      "name": "medgemma2",
-      "fullName": "medgemma2"
+      "name": "mistral-large-4",
+      "fullName": "mistral-large-4"
     },
     {
       "name": "muse-spark-open",
