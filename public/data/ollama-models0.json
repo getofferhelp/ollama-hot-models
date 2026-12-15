@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T12:28:25.969877",
+  "lastUpdated": "2026-12-15T18:20:33.548028",
   "models": [
     {
       "name": "llama3.1",
@@ -90,12 +90,12 @@
       "fullName": "codellama"
     },
     {
-      "name": "gemma",
-      "fullName": "gemma"
-    },
-    {
       "name": "qwen",
       "fullName": "qwen"
+    },
+    {
+      "name": "gemma",
+      "fullName": "gemma"
     },
     {
       "name": "qwen3.6",
@@ -234,12 +234,12 @@
       "fullName": "smollm"
     },
     {
-      "name": "mistral-small3.2",
-      "fullName": "mistral-small3.2"
-    },
-    {
       "name": "sqlcoder",
       "fullName": "sqlcoder"
+    },
+    {
+      "name": "mistral-small3.2",
+      "fullName": "mistral-small3.2"
     },
     {
       "name": "llava-llama3",
@@ -366,6 +366,10 @@
       "fullName": "wizard-vicuna-uncensored"
     },
     {
+      "name": "qwen4",
+      "fullName": "qwen4"
+    },
+    {
       "name": "mistral-large",
       "fullName": "mistral-large"
     },
@@ -408,10 +412,6 @@
     {
       "name": "wizardlm2",
       "fullName": "wizardlm2"
-    },
-    {
-      "name": "qwen4",
-      "fullName": "qwen4"
     },
     {
       "name": "llama2-chinese",
@@ -470,12 +470,12 @@
       "fullName": "llama-guard3"
     },
     {
-      "name": "stable-code",
-      "fullName": "stable-code"
-    },
-    {
       "name": "aya-expanse",
       "fullName": "aya-expanse"
+    },
+    {
+      "name": "stable-code",
+      "fullName": "stable-code"
     },
     {
       "name": "xwinlm",
@@ -514,12 +514,12 @@
       "fullName": "yarn-llama2"
     },
     {
-      "name": "granite3.2-vision",
-      "fullName": "granite3.2-vision"
-    },
-    {
       "name": "nemotron-3-nano",
       "fullName": "nemotron-3-nano"
+    },
+    {
+      "name": "granite3.2-vision",
+      "fullName": "granite3.2-vision"
     },
     {
       "name": "llama3-gradient",
@@ -538,12 +538,12 @@
       "fullName": "starling-lm"
     },
     {
-      "name": "granite3-moe",
-      "fullName": "granite3-moe"
-    },
-    {
       "name": "solar",
       "fullName": "solar"
+    },
+    {
+      "name": "granite3-moe",
+      "fullName": "granite3-moe"
     },
     {
       "name": "shieldgemma",
@@ -622,16 +622,16 @@
       "fullName": "tinydolphin"
     },
     {
+      "name": "granite4.1",
+      "fullName": "granite4.1"
+    },
+    {
       "name": "medllama2",
       "fullName": "medllama2"
     },
     {
       "name": "nemotron-mini",
       "fullName": "nemotron-mini"
-    },
-    {
-      "name": "granite4.1",
-      "fullName": "granite4.1"
     },
     {
       "name": "deepseek-ocr",
@@ -790,12 +790,12 @@
       "fullName": "glm-5.3"
     },
     {
-      "name": "granite3.2",
-      "fullName": "granite3.2"
-    },
-    {
       "name": "inkling-2-mini",
       "fullName": "inkling-2-mini"
+    },
+    {
+      "name": "granite3.2",
+      "fullName": "granite3.2"
     },
     {
       "name": "granite-embedding",
@@ -866,24 +866,24 @@
       "fullName": "olmo-3.1"
     },
     {
-      "name": "deepseek-v2.5",
-      "fullName": "deepseek-v2.5"
-    },
-    {
       "name": "embeddinggemma-2",
       "fullName": "embeddinggemma-2"
+    },
+    {
+      "name": "deepseek-v2.5",
+      "fullName": "deepseek-v2.5"
     },
     {
       "name": "bge-large",
       "fullName": "bge-large"
     },
     {
-      "name": "smallthinker",
-      "fullName": "smallthinker"
-    },
-    {
       "name": "bonsai-2",
       "fullName": "bonsai-2"
+    },
+    {
+      "name": "smallthinker",
+      "fullName": "smallthinker"
     },
     {
       "name": "kimi-k2.7-code",
@@ -926,12 +926,12 @@
       "fullName": "ripple-preview"
     },
     {
-      "name": "command-r7b-arabic",
-      "fullName": "command-r7b-arabic"
-    },
-    {
       "name": "laguna-s-2.1",
       "fullName": "laguna-s-2.1"
+    },
+    {
+      "name": "command-r7b-arabic",
+      "fullName": "command-r7b-arabic"
     },
     {
       "name": "d3",
@@ -958,28 +958,28 @@
       "fullName": "clef"
     },
     {
-      "name": "nemotron-3-ultra",
-      "fullName": "nemotron-3-ultra"
-    },
-    {
       "name": "lfm3",
       "fullName": "lfm3"
     },
     {
-      "name": "strands-decider",
-      "fullName": "strands-decider"
+      "name": "nemotron-3-ultra",
+      "fullName": "nemotron-3-ultra"
     },
     {
-      "name": "flint",
-      "fullName": "flint"
+      "name": "d1",
+      "fullName": "d1"
     },
     {
       "name": "nimble",
       "fullName": "nimble"
     },
     {
-      "name": "d1",
-      "fullName": "d1"
+      "name": "flint",
+      "fullName": "flint"
+    },
+    {
+      "name": "strands-decider",
+      "fullName": "strands-decider"
     },
     {
       "name": "clef-flash",
@@ -990,12 +990,12 @@
       "fullName": "kimi-k3"
     },
     {
-      "name": "minicpm-v4.6",
-      "fullName": "minicpm-v4.6"
-    },
-    {
       "name": "nemotron-3.5-bolt",
       "fullName": "nemotron-3.5-bolt"
+    },
+    {
+      "name": "minicpm-v4.6",
+      "fullName": "minicpm-v4.6"
     },
     {
       "name": "d1-omni",
@@ -1038,12 +1038,20 @@
       "fullName": "lfm3-audio"
     },
     {
+      "name": "molmo3",
+      "fullName": "molmo3"
+    },
+    {
       "name": "nemotron-3.5-super",
       "fullName": "nemotron-3.5-super"
     },
     {
       "name": "kev",
       "fullName": "kev"
+    },
+    {
+      "name": "laya",
+      "fullName": "laya"
     },
     {
       "name": "minimax-m3.1-flash",
@@ -1054,16 +1062,8 @@
       "fullName": "granite4.1-guardian"
     },
     {
-      "name": "laya",
-      "fullName": "laya"
-    },
-    {
       "name": "laguna-xs.2",
       "fullName": "laguna-xs.2"
-    },
-    {
-      "name": "molmo3",
-      "fullName": "molmo3"
     },
     {
       "name": "nimble-v3",
@@ -1082,12 +1082,12 @@
       "fullName": "mistral-large-4"
     },
     {
-      "name": "muse-spark-open",
-      "fullName": "muse-spark-open"
-    },
-    {
       "name": "glm-5.4",
       "fullName": "glm-5.4"
+    },
+    {
+      "name": "muse-spark-open",
+      "fullName": "muse-spark-open"
     },
     {
       "name": "flint-1.1",
