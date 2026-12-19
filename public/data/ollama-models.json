@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T05:21:33.689109",
+  "lastUpdated": "2026-12-19T04:33:43.982422",
   "models": [
     {
       "name": "deepseek-r1",
@@ -6637,6 +6637,54 @@
         }
       ],
       "defaultSize": "2b",
+      "defaultDiskSize": "未知"
+    },
+    {
+      "name": "molmoweb2",
+      "fullName": "molmoweb2",
+      "description": "5,386",
+      "modelSize": "2b",
+      "tags": [
+        "2b",
+        "4b",
+        "9b",
+        "27b"
+      ],
+      "downloads": "0",
+      "lastUpdated": "Unknown",
+      "runCommand": "ollama run molmoweb2",
+      "parameterVersions": [
+        {
+          "size": "2b",
+          "diskSize": "未知"
+        },
+        {
+          "size": "4b",
+          "diskSize": "未知"
+        },
+        {
+          "size": "9b",
+          "diskSize": "未知"
+        },
+        {
+          "size": "27b",
+          "diskSize": "未知"
+        }
+      ],
+      "defaultSize": "2b",
+      "defaultDiskSize": "未知"
+    },
+    {
+      "name": "embeddinggemma-biomed",
+      "fullName": "embeddinggemma-biomed",
+      "description": "3,801",
+      "modelSize": "",
+      "tags": [],
+      "downloads": "0",
+      "lastUpdated": "3 days ago",
+      "runCommand": "ollama run embeddinggemma-biomed",
+      "parameterVersions": [],
+      "defaultSize": "",
       "defaultDiskSize": "未知"
     }
   ]
