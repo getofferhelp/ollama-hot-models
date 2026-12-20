@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T04:33:43.982422",
+  "lastUpdated": "2026-12-20T04:21:46.812030",
   "models": [
     {
       "name": "deepseek-r1",
@@ -6683,6 +6683,52 @@
       "downloads": "0",
       "lastUpdated": "3 days ago",
       "runCommand": "ollama run embeddinggemma-biomed",
+      "parameterVersions": [],
+      "defaultSize": "",
+      "defaultDiskSize": "未知"
+    },
+    {
+      "name": "muse-glimmer-1.5",
+      "fullName": "muse-glimmer-1.5",
+      "description": "20.1K",
+      "modelSize": "30b",
+      "tags": [
+        "30b"
+      ],
+      "downloads": "0",
+      "lastUpdated": "20 hours ago",
+      "runCommand": "ollama run muse-glimmer-1.5",
+      "parameterVersions": [
+        {
+          "size": "30b",
+          "diskSize": "未知"
+        }
+      ],
+      "defaultSize": "30b",
+      "defaultDiskSize": "未知"
+    },
+    {
+      "name": "mistral-5-nano",
+      "fullName": "mistral-5-nano",
+      "description": "1,592",
+      "modelSize": "",
+      "tags": [],
+      "downloads": "0",
+      "lastUpdated": "Unknown",
+      "runCommand": "ollama run mistral-5-nano",
+      "parameterVersions": [],
+      "defaultSize": "",
+      "defaultDiskSize": "未知"
+    },
+    {
+      "name": "mistral-5-flash",
+      "fullName": "mistral-5-flash",
+      "description": "842",
+      "modelSize": "",
+      "tags": [],
+      "downloads": "0",
+      "lastUpdated": "Unknown",
+      "runCommand": "ollama run mistral-5-flash",
       "parameterVersions": [],
       "defaultSize": "",
       "defaultDiskSize": "未知"
