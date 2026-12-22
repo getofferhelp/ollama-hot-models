@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T03:59:20.055729",
+  "lastUpdated": "2026-12-22T05:35:40.621169",
   "models": [
     {
       "name": "llama3.1",
@@ -98,12 +98,12 @@
       "fullName": "gemma"
     },
     {
-      "name": "qwen3.6",
-      "fullName": "qwen3.6"
-    },
-    {
       "name": "qwen3-vl",
       "fullName": "qwen3-vl"
+    },
+    {
+      "name": "qwen3.6",
+      "fullName": "qwen3.6"
     },
     {
       "name": "phi4",
@@ -178,12 +178,12 @@
       "fullName": "codegemma"
     },
     {
-      "name": "snowflake-arctic-embed",
-      "fullName": "snowflake-arctic-embed"
-    },
-    {
       "name": "orca-mini",
       "fullName": "orca-mini"
+    },
+    {
+      "name": "snowflake-arctic-embed",
+      "fullName": "snowflake-arctic-embed"
     },
     {
       "name": "embeddinggemma",
@@ -222,12 +222,12 @@
       "fullName": "llama2-uncensored"
     },
     {
-      "name": "falcon3",
-      "fullName": "falcon3"
-    },
-    {
       "name": "smollm",
       "fullName": "smollm"
+    },
+    {
+      "name": "falcon3",
+      "fullName": "falcon3"
     },
     {
       "name": "gemma3n",
@@ -242,20 +242,20 @@
       "fullName": "mistral-small3.2"
     },
     {
-      "name": "llava-llama3",
-      "fullName": "llava-llama3"
-    },
-    {
       "name": "moondream",
       "fullName": "moondream"
     },
     {
-      "name": "qwq",
-      "fullName": "qwq"
+      "name": "llava-llama3",
+      "fullName": "llava-llama3"
     },
     {
       "name": "qwen3-coder-next",
       "fullName": "qwen3-coder-next"
+    },
+    {
+      "name": "qwq",
+      "fullName": "qwq"
     },
     {
       "name": "glm-4.7-flash",
@@ -282,12 +282,12 @@
       "fullName": "openhermes"
     },
     {
-      "name": "dolphin-mixtral",
-      "fullName": "dolphin-mixtral"
-    },
-    {
       "name": "phi4-mini",
       "fullName": "phi4-mini"
+    },
+    {
+      "name": "dolphin-mixtral",
+      "fullName": "dolphin-mixtral"
     },
     {
       "name": "dolphin-mistral",
@@ -298,12 +298,12 @@
       "fullName": "llama4"
     },
     {
-      "name": "hermes3",
-      "fullName": "hermes3"
-    },
-    {
       "name": "qwen4",
       "fullName": "qwen4"
+    },
+    {
+      "name": "hermes3",
+      "fullName": "hermes3"
     },
     {
       "name": "granite-code",
@@ -382,12 +382,12 @@
       "fullName": "llava-phi3"
     },
     {
-      "name": "zephyr",
-      "fullName": "zephyr"
-    },
-    {
       "name": "glm4",
       "fullName": "glm4"
+    },
+    {
+      "name": "zephyr",
+      "fullName": "zephyr"
     },
     {
       "name": "lfm2.5-thinking",
@@ -434,20 +434,20 @@
       "fullName": "yi-coder"
     },
     {
-      "name": "openthinker",
-      "fullName": "openthinker"
-    },
-    {
       "name": "granite3.3",
       "fullName": "granite3.3"
     },
     {
-      "name": "codeqwen",
-      "fullName": "codeqwen"
+      "name": "openthinker",
+      "fullName": "openthinker"
     },
     {
       "name": "aya",
       "fullName": "aya"
+    },
+    {
+      "name": "codeqwen",
+      "fullName": "codeqwen"
     },
     {
       "name": "lfm2",
@@ -494,12 +494,12 @@
       "fullName": "granite3.1-dense"
     },
     {
-      "name": "phi3.5",
-      "fullName": "phi3.5"
-    },
-    {
       "name": "mistral-small3.1",
       "fullName": "mistral-small3.1"
+    },
+    {
+      "name": "phi3.5",
+      "fullName": "phi3.5"
     },
     {
       "name": "samantha-mistral",
@@ -534,12 +534,12 @@
       "fullName": "phind-codellama"
     },
     {
-      "name": "starling-lm",
-      "fullName": "starling-lm"
-    },
-    {
       "name": "solar",
       "fullName": "solar"
+    },
+    {
+      "name": "starling-lm",
+      "fullName": "starling-lm"
     },
     {
       "name": "granite3-moe",
@@ -558,12 +558,12 @@
       "fullName": "wizardlm"
     },
     {
-      "name": "deepcoder",
-      "fullName": "deepcoder"
-    },
-    {
       "name": "nemotron-3.5-lightning",
       "fullName": "nemotron-3.5-lightning"
+    },
+    {
+      "name": "deepcoder",
+      "fullName": "deepcoder"
     },
     {
       "name": "orca2",
@@ -698,16 +698,16 @@
       "fullName": "mathstral"
     },
     {
+      "name": "inkling-2-mini",
+      "fullName": "inkling-2-mini"
+    },
+    {
       "name": "solar-pro",
       "fullName": "solar-pro"
     },
     {
       "name": "magicoder",
       "fullName": "magicoder"
-    },
-    {
-      "name": "inkling-2-mini",
-      "fullName": "inkling-2-mini"
     },
     {
       "name": "stablelm-zephyr",
@@ -734,12 +734,12 @@
       "fullName": "minimax-m3"
     },
     {
-      "name": "duckdb-nsql",
-      "fullName": "duckdb-nsql"
-    },
-    {
       "name": "deepseek-v4-pro",
       "fullName": "deepseek-v4-pro"
+    },
+    {
+      "name": "duckdb-nsql",
+      "fullName": "duckdb-nsql"
     },
     {
       "name": "firefunction-v2",
@@ -762,12 +762,12 @@
       "fullName": "kimi-k2.6"
     },
     {
-      "name": "open-orca-platypus2",
-      "fullName": "open-orca-platypus2"
-    },
-    {
       "name": "muse-glimmer",
       "fullName": "muse-glimmer"
+    },
+    {
+      "name": "open-orca-platypus2",
+      "fullName": "open-orca-platypus2"
     },
     {
       "name": "codebooga",
@@ -850,12 +850,12 @@
       "fullName": "alfred"
     },
     {
-      "name": "granite3-guardian",
-      "fullName": "granite3-guardian"
-    },
-    {
       "name": "embeddinggemma-2",
       "fullName": "embeddinggemma-2"
+    },
+    {
+      "name": "granite3-guardian",
+      "fullName": "granite3-guardian"
     },
     {
       "name": "phi4-mini-reasoning",
@@ -894,12 +894,12 @@
       "fullName": "kimi-k2.7-code"
     },
     {
-      "name": "command-a",
-      "fullName": "command-a"
-    },
-    {
       "name": "mimo-v2.6",
       "fullName": "mimo-v2.6"
+    },
+    {
+      "name": "command-a",
+      "fullName": "command-a"
     },
     {
       "name": "medgemma1.5",
@@ -910,12 +910,12 @@
       "fullName": "cogito-2.1"
     },
     {
-      "name": "functiongemma",
-      "fullName": "functiongemma"
-    },
-    {
       "name": "tev1",
       "fullName": "tev1"
+    },
+    {
+      "name": "functiongemma",
+      "fullName": "functiongemma"
     },
     {
       "name": "d3",
@@ -970,12 +970,12 @@
       "fullName": "d1"
     },
     {
-      "name": "nimble",
-      "fullName": "nimble"
-    },
-    {
       "name": "nemotron-3.5-bolt",
       "fullName": "nemotron-3.5-bolt"
+    },
+    {
+      "name": "nimble",
+      "fullName": "nimble"
     },
     {
       "name": "flint",
@@ -1006,12 +1006,12 @@
       "fullName": "d1-omni"
     },
     {
-      "name": "lfm3-omni",
-      "fullName": "lfm3-omni"
-    },
-    {
       "name": "molmo3",
       "fullName": "molmo3"
+    },
+    {
+      "name": "lfm3-omni",
+      "fullName": "lfm3-omni"
     },
     {
       "name": "north-mini-code-1.0",
@@ -1046,12 +1046,12 @@
       "fullName": "nemotron-3.5-super"
     },
     {
-      "name": "kev",
-      "fullName": "kev"
-    },
-    {
       "name": "medgemma2",
       "fullName": "medgemma2"
+    },
+    {
+      "name": "kev",
+      "fullName": "kev"
     },
     {
       "name": "laya",
@@ -1064,6 +1064,10 @@
     {
       "name": "granite4.1-guardian",
       "fullName": "granite4.1-guardian"
+    },
+    {
+      "name": "muse-glimmer-1.5",
+      "fullName": "muse-glimmer-1.5"
     },
     {
       "name": "glm-5.4",
@@ -1084,10 +1088,6 @@
     {
       "name": "mistral-large-4",
       "fullName": "mistral-large-4"
-    },
-    {
-      "name": "muse-glimmer-1.5",
-      "fullName": "muse-glimmer-1.5"
     },
     {
       "name": "flint-1.1",
@@ -1118,24 +1118,24 @@
       "fullName": "hy4"
     },
     {
-      "name": "ergo",
-      "fullName": "ergo"
-    },
-    {
       "name": "clef-2",
       "fullName": "clef-2"
+    },
+    {
+      "name": "mistral-5-nano",
+      "fullName": "mistral-5-nano"
     },
     {
       "name": "molmoweb2",
       "fullName": "molmoweb2"
     },
     {
-      "name": "embeddinggemma-biomed",
-      "fullName": "embeddinggemma-biomed"
+      "name": "ergo",
+      "fullName": "ergo"
     },
     {
-      "name": "mistral-5-nano",
-      "fullName": "mistral-5-nano"
+      "name": "embeddinggemma-biomed",
+      "fullName": "embeddinggemma-biomed"
     },
     {
       "name": "d3.1-nano",
