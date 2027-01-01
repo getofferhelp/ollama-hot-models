@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T05:40:56.033418",
+  "lastUpdated": "2027-01-01T06:05:05.867522",
   "models": [
     {
       "name": "deepseek-r1",
@@ -6731,6 +6731,26 @@
       "runCommand": "ollama run mistral-5-flash",
       "parameterVersions": [],
       "defaultSize": "",
+      "defaultDiskSize": "未知"
+    },
+    {
+      "name": "kimi-k3.2-flash",
+      "fullName": "kimi-k3.2-flash",
+      "description": "1,358",
+      "modelSize": "335b",
+      "tags": [
+        "335b"
+      ],
+      "downloads": "0",
+      "lastUpdated": "1 week ago",
+      "runCommand": "ollama run kimi-k3.2-flash",
+      "parameterVersions": [
+        {
+          "size": "335b",
+          "diskSize": "未知"
+        }
+      ],
+      "defaultSize": "335b",
       "defaultDiskSize": "未知"
     }
   ]
